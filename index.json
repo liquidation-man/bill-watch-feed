@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:25:29.885Z",
+  "generatedAt": "2026-11-29T20:55:59.876Z",
   "items": [
     {
       "billId": "ADMRUL_2100000287474",
@@ -9,6 +9,48 @@
       "administration": "이재명정부",
       "date": "2026-12-01",
       "tags": []
+    },
+    {
+      "billId": "LAW_292331",
+      "title": "관세청과 그 소속기관 직제 시행규칙",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-11-30",
+      "tags": [
+        "세금"
+      ]
+    },
+    {
+      "billId": "LAW_292329",
+      "title": "고용노동부와 그 소속기관 직제 시행규칙",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-11-30",
+      "tags": []
+    },
+    {
+      "billId": "LAW_292327",
+      "title": "중국산 에이치(H) 형강에 대한 덤핑방지관세의 부과에 관한 규칙",
+      "stage": "제정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-11-30",
+      "tags": [
+        "세금"
+      ]
+    },
+    {
+      "billId": "LAW_292325",
+      "title": "여객자동차 운수사업법 시행규칙",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-11-30",
+      "tags": [
+        "교통"
+      ]
     },
     {
       "billId": "POLICY_148976706",
