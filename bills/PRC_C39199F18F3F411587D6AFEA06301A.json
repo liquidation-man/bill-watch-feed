@@ -1,7 +1,7 @@
 {
   "billId": "PRC_C39199F18F3F411587D6AFEA06301A",
   "title": "수산업협동조합의 부실예방 및 구조개선에 관한 법률 일부개정법률안",
-  "committee": "",
+  "committee": "농림축산식품해양수산위원회",
   "proposer": "김성범의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_C39199F18F3F411587D6AFEA06301A&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "농업"
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "billId": "PRC_009B3185FF034C23ADA1C607F97B4D",
   "title": "순환경제사회 전환 촉진법 일부개정법률안",
-  "committee": "",
+  "committee": "기후에너지환경노동위원회",
   "proposer": "박지혜의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_009B3185FF034C23ADA1C607F97B4D&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "환경"
+  ]
 }

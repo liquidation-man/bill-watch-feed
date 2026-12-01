@@ -1,7 +1,7 @@
 {
   "billId": "PRC_588842C706B04C88BA91FA496445D8",
   "title": "자연재해대책법 일부개정법률안",
-  "committee": "",
+  "committee": "행정안전위원회",
   "proposer": "임호선의원 등 11인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_588842C706B04C88BA91FA496445D8&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "행정"
+  ]
 }
