@@ -1,7 +1,7 @@
 {
   "billId": "PRC_4C744C047312430C9C34904BC08262",
   "title": "전남광주통합특별시 설치에 따른 지방행정체제 개편 반영을 위한 산업통상부 소관 42개 법률의 일부개정에 관한 법률안",
-  "committee": "",
+  "committee": "산업통상자원중소벤처기업위원회",
   "proposer": "정진욱의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4C744C047312430C9C34904BC08262&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "산업"
+  ]
 }

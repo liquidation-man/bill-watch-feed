@@ -1,7 +1,7 @@
 {
   "billId": "PRC_A0E1420C71164103A52FC1FE8E36DE",
   "title": "인천국제공항공사법 일부개정법률안",
-  "committee": "",
+  "committee": "국토교통위원회",
   "proposer": "정일영의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A0E1420C71164103A52FC1FE8E36DE&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "교통"
+  ]
 }

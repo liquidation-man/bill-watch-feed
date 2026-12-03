@@ -1,7 +1,7 @@
 {
   "billId": "PRC_K2K6J0J8F2D5F1D4B3C5J0K0J0H9I4",
   "title": "공직선거법 일부개정법률안",
-  "committee": "",
+  "committee": "행정안전위원회",
   "proposer": "김동아의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_K2K6J0J8F2D5F1D4B3C5J0K0J0H9I4&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "행정"
+  ]
 }
