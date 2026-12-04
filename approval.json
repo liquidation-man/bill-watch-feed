@@ -1,18 +1,18 @@
 {
   "source": "한국갤럽",
-  "reportTitle": "데일리 오피니언 제681호(2026년 11월 1주) - 기관별 신뢰 여부, 국정감사 평가, 활약한 국회의원 #헌재 #법원 #공수처 #경찰청 #중수청 #공소청",
-  "reportUrl": "https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1666",
-  "period": "2026년 11월 첫째 주(3~5일)",
+  "reportTitle": "데일리 오피니언 제685호(2026년 12월 1주) - 선호 장래 정치 지도자, 분야별 정책 평가",
+  "reportUrl": "https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1671",
+  "period": "2026년 12월 첫째 주(1~3일)",
   "approval": {
-    "approvePct": 41,
+    "approvePct": 40,
     "disapprovePct": 50,
-    "undecidedPct": 9
+    "undecidedPct": 10
   },
   "partySupport": {
     "parties": [
       {
         "name": "더불어민주당",
-        "pct": 36
+        "pct": 37
       },
       {
         "name": "국민의힘",
@@ -20,14 +20,10 @@
       },
       {
         "name": "조국혁신당",
-        "pct": 3
-      },
-      {
-        "name": "개혁신당",
-        "pct": 2
+        "pct": 4
       }
     ],
-    "undecidedPct": 28
+    "undecidedPct": 26
   },
-  "fetchedAt": "2026-12-03T07:46:17.452Z"
+  "fetchedAt": "2026-12-04T08:29:38.236Z"
 }

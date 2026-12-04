@@ -1,7 +1,7 @@
 {
   "billId": "PRC_C0CDC63954AE4200AACF109D611ED5",
   "title": "국가를 당사자로 하는 계약에 관한 법률 일부개정법률안",
-  "committee": "",
+  "committee": "재정경제기획위원회",
   "proposer": "서왕진의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_C0CDC63954AE4200AACF109D611ED5&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "세금"
+  ]
 }
