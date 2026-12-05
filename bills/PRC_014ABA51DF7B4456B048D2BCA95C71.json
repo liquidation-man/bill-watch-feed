@@ -1,7 +1,7 @@
 {
   "billId": "PRC_014ABA51DF7B4456B048D2BCA95C71",
   "title": "국제항해선박 및 항만시설의 보안에 관한 법률 일부개정법률안",
-  "committee": "",
+  "committee": "농림축산식품해양수산위원회",
   "proposer": "김용태의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_014ABA51DF7B4456B048D2BCA95C71&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "농업"
+  ]
 }

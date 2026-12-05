@@ -1,7 +1,7 @@
 {
   "billId": "PRC_46C78C46C7A74390ACBBC6A5B21209",
   "title": "오존층 보호 등을 위한 특정물질의 관리에 관한 법률 일부개정법률안",
-  "committee": "",
+  "committee": "산업통상자원중소벤처기업위원회",
   "proposer": "김도읍의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_46C78C46C7A74390ACBBC6A5B21209&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "산업"
+  ]
 }

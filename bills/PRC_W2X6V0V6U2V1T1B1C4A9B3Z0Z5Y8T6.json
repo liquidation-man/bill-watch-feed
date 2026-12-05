@@ -1,7 +1,7 @@
 {
   "billId": "PRC_W2X6V0V6U2V1T1B1C4A9B3Z0Z5Y8T6",
   "title": "에너지기본권 보장에 관한 법률안",
-  "committee": "",
+  "committee": "기후에너지환경노동위원회",
   "proposer": "최혁진의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W2X6V0V6U2V1T1B1C4A9B3Z0Z5Y8T6&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "환경"
+  ]
 }
