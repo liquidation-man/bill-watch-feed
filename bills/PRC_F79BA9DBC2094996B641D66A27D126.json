@@ -1,7 +1,7 @@
 {
   "billId": "PRC_F79BA9DBC2094996B641D66A27D126",
   "title": "지방세징수법 일부개정법률안",
-  "committee": "",
+  "committee": "행정안전위원회",
   "proposer": "김영진의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F79BA9DBC2094996B641D66A27D126&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "행정"
+  ]
 }

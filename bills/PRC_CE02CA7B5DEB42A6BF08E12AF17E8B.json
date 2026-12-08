@@ -1,7 +1,7 @@
 {
   "billId": "PRC_CE02CA7B5DEB42A6BF08E12AF17E8B",
   "title": "상호저축은행법 일부개정법률안",
-  "committee": "",
+  "committee": "정무위원회",
   "proposer": "박민규의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_CE02CA7B5DEB42A6BF08E12AF17E8B&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "금융"
+  ]
 }
