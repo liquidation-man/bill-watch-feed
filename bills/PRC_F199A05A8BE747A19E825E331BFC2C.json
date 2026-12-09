@@ -1,7 +1,7 @@
 {
   "billId": "PRC_F199A05A8BE747A19E825E331BFC2C",
   "title": "국가유공자 등 단체 설립에 관한 법률 일부개정법률안",
-  "committee": "",
+  "committee": "정무위원회",
   "proposer": "이강일의원 등 16인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F199A05A8BE747A19E825E331BFC2C&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "금융"
+  ]
 }

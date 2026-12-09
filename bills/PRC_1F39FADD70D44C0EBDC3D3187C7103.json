@@ -1,7 +1,7 @@
 {
   "billId": "PRC_1F39FADD70D44C0EBDC3D3187C7103",
   "title": "지역신문발전지원 특별법 일부개정법률안",
-  "committee": "",
+  "committee": "문화체육관광위원회",
   "proposer": "노종면의원 등 11인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_1F39FADD70D44C0EBDC3D3187C7103&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "문화"
+  ]
 }

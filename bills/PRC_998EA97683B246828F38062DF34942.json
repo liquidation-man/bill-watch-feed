@@ -1,7 +1,7 @@
 {
   "billId": "PRC_998EA97683B246828F38062DF34942",
   "title": "진실·화해를 위한 과거사정리 기본법 일부개정법률안",
-  "committee": "",
+  "committee": "행정안전위원회",
   "proposer": "박지원의원 등 14인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_998EA97683B246828F38062DF34942&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "행정"
+  ]
 }
