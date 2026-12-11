@@ -1,7 +1,7 @@
 {
   "billId": "PRC_03439AB6033A43D8AC22D90F183740",
   "title": "공직자의 이해충돌 방지법 일부개정법률안",
-  "committee": "",
+  "committee": "정무위원회",
   "proposer": "한민수의원 등 11인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_03439AB6033A43D8AC22D90F183740&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "금융"
+  ]
 }

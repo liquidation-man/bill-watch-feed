@@ -1,7 +1,7 @@
 {
   "billId": "PRC_61A4C641640A46C8ABB8FF0CEC9D85",
   "title": "신용정보의 이용 및 보호에 관한 법률 일부개정법률안",
-  "committee": "",
+  "committee": "정무위원회",
   "proposer": "김현정의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_61A4C641640A46C8ABB8FF0CEC9D85&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "금융"
+  ]
 }
