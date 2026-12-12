@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:23:06.243Z",
+  "generatedAt": "2026-12-12T22:36:05.008Z",
   "items": [
     {
       "billId": "POLICY_148977826",
@@ -2790,6 +2790,26 @@
       "tags": []
     },
     {
+      "billId": "ADMRUL_2100000289492",
+      "title": "수입수산물 유통이력신고 및 이력조사에 관한 고시",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-10",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000289478",
+      "title": "통계작성의 변경승인(협의) 고시(결혼중개업실태조사)",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-10",
+      "tags": [
+        "통계"
+      ]
+    },
+    {
       "billId": "ADMRUL_2100000289476",
       "title": "국가기록원 위임ㆍ전결규정",
       "stage": "일부개정",
@@ -2874,8 +2894,30 @@
       ]
     },
     {
+      "billId": "ADMRUL_2100000289420",
+      "title": "통계작성의 변경승인(협의) 고시(서울특별시기본통계)",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-10",
+      "tags": [
+        "통계"
+      ]
+    },
+    {
       "billId": "ADMRUL_2100000289418",
       "title": "통계작성의 변경승인(협의) 고시(지역소득)",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-10",
+      "tags": [
+        "통계"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000289416",
+      "title": "통계작성의 변경승인(협의) 고시(국세통계)",
       "stage": "일부개정",
       "category": "개정",
       "administration": "이재명정부",
