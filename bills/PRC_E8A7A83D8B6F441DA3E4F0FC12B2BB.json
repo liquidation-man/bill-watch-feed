@@ -1,7 +1,7 @@
 {
   "billId": "PRC_E8A7A83D8B6F441DA3E4F0FC12B2BB",
   "title": "전남광주통합특별시 설치에 따른 지방행정체제 개편 반영을 위한 식품의약품안전처 소관 15개 법률의 일부개정에 관한 법률안",
-  "committee": "",
+  "committee": "보건복지위원회",
   "proposer": "전진숙의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E8A7A83D8B6F441DA3E4F0FC12B2BB&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "보건"
+  ]
 }

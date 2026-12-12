@@ -1,7 +1,7 @@
 {
   "billId": "PRC_F933FDC4112540028236B53DDEF2E2",
   "title": "119긴급신고의 관리 및 운영에 관한 법률 일부개정법률안",
-  "committee": "",
+  "committee": "행정안전위원회",
   "proposer": "김석기의원 등 11인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F933FDC4112540028236B53DDEF2E2&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "행정"
+  ]
 }
