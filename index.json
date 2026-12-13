@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T22:36:05.008Z",
+  "generatedAt": "2026-12-13T13:33:19.720Z",
   "items": [
     {
       "billId": "POLICY_148977826",
@@ -2752,6 +2752,17 @@
     {
       "billId": "ADMRUL_2100000289512",
       "title": "통계작성의 변경 승인(협의) 고시(울주군중장년통계)",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-10",
+      "tags": [
+        "통계"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000289510",
+      "title": "통계작성의 변경승인(협의) 고시(인구동태패널통계)",
       "stage": "일부개정",
       "category": "개정",
       "administration": "이재명정부",
