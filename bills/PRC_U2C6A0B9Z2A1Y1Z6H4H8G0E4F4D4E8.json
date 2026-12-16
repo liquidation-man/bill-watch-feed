@@ -1,7 +1,7 @@
 {
   "billId": "PRC_U2C6A0B9Z2A1Y1Z6H4H8G0E4F4D4E8",
   "title": "장애인고용촉진 및 직업재활법 일부개정법률안",
-  "committee": "",
+  "committee": "기후에너지환경노동위원회",
   "proposer": "김정호의원 등 17인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_U2C6A0B9Z2A1Y1Z6H4H8G0E4F4D4E8&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "환경"
+  ]
 }

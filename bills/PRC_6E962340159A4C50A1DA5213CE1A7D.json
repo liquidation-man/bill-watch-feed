@@ -1,7 +1,7 @@
 {
   "billId": "PRC_6E962340159A4C50A1DA5213CE1A7D",
   "title": "건강기능식품에 관한 법률 일부개정법률안",
-  "committee": "",
+  "committee": "보건복지위원회",
   "proposer": "안태준의원 등 11인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_6E962340159A4C50A1DA5213CE1A7D&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "보건"
+  ]
 }

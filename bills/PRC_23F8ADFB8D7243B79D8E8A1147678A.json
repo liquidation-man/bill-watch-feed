@@ -1,7 +1,7 @@
 {
   "billId": "PRC_23F8ADFB8D7243B79D8E8A1147678A",
   "title": "근로자퇴직급여 보장법 일부개정법률안",
-  "committee": "",
+  "committee": "기후에너지환경노동위원회",
   "proposer": "안호영의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_23F8ADFB8D7243B79D8E8A1147678A&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "환경"
+  ]
 }

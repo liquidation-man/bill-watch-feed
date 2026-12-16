@@ -1,7 +1,7 @@
 {
   "billId": "PRC_2998F97FCD9D4DD8B5A5D464FE63D0",
   "title": "지진·화산재해대책법 일부개정법률안",
-  "committee": "",
+  "committee": "행정안전위원회",
   "proposer": "안호영의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2998F97FCD9D4DD8B5A5D464FE63D0&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "행정"
+  ]
 }

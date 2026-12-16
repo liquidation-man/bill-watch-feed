@@ -1,7 +1,7 @@
 {
   "billId": "PRC_3406616659474D7494813BD204A361",
   "title": "동물복지기본법안",
-  "committee": "",
+  "committee": "농림축산식품해양수산위원회",
   "proposer": "문금주의원 등 11인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_3406616659474D7494813BD204A361&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "농업"
+  ]
 }
