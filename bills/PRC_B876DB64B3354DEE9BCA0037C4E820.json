@@ -1,7 +1,7 @@
 {
   "billId": "PRC_B876DB64B3354DEE9BCA0037C4E820",
   "title": "국가공무원법 일부개정법률안",
-  "committee": "",
+  "committee": "행정안전위원회",
   "proposer": "정춘생의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B876DB64B3354DEE9BCA0037C4E820&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "행정"
+  ]
 }
