@@ -1,7 +1,7 @@
 {
   "billId": "PRC_2C7F08B13AB14BD6BF9F5C06753122",
   "title": "지방재정법 일부개정법률안",
-  "committee": "",
+  "committee": "행정안전위원회",
   "proposer": "황정아의원 등 11인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2C7F08B13AB14BD6BF9F5C06753122&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "행정"
+  ]
 }
