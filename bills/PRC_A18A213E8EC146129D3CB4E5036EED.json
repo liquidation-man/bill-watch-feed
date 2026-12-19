@@ -1,7 +1,7 @@
 {
   "billId": "PRC_A18A213E8EC146129D3CB4E5036EED",
   "title": "형사소송법 일부개정법률안",
-  "committee": "",
+  "committee": "법제사법위원회",
   "proposer": "황운하의원 등 11인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A18A213E8EC146129D3CB4E5036EED&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "법"
+  ]
 }

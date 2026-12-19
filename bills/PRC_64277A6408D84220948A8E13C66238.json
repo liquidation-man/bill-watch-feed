@@ -1,7 +1,7 @@
 {
   "billId": "PRC_64277A6408D84220948A8E13C66238",
   "title": "국립소방병원의 설립 및 운영에 관한 법률 일부개정법률안",
-  "committee": "",
+  "committee": "행정안전위원회",
   "proposer": "임호선의원 등 11인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_64277A6408D84220948A8E13C66238&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "행정"
+  ]
 }

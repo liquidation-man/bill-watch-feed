@@ -1,7 +1,7 @@
 {
   "billId": "PRC_4C57CB7EEAD543B692462BF3A059A5",
   "title": "콩팥병의 예방 및 관리에 관한 법률안",
-  "committee": "",
+  "committee": "보건복지위원회",
   "proposer": "이만희의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4C57CB7EEAD543B692462BF3A059A5&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "보건"
+  ]
 }
