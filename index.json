@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-19T05:25:20.136Z",
+  "generatedAt": "2026-12-19T17:35:27.560Z",
   "items": [
+    {
+      "billId": "POLICY_148978355",
+      "title": "한미 정상, 조선협력 의지 재확인…이 대통령 \"핵잠·원자력 협의 가속\" 당부",
+      "stage": "정책뉴스",
+      "category": "정책",
+      "administration": "이재명정부",
+      "date": "2026-12-19",
+      "tags": []
+    },
     {
       "billId": "POLICY_148978341",
       "title": "AI 시대 '특허 검색', 일상어로 묻고 쉽게 설명 듣는다",
@@ -3053,6 +3062,17 @@
     {
       "billId": "ADMRUL_2100000289846",
       "title": "통계작성의 변경승인(협의) 고시(혈액정보통계)",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-17",
+      "tags": [
+        "통계"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000289844",
+      "title": "통계작성의 변경승인(협의) 고시(장래인구추계)",
       "stage": "일부개정",
       "category": "개정",
       "administration": "이재명정부",
