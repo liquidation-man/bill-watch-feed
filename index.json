@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:10:32.012Z",
+  "generatedAt": "2026-12-20T12:40:20.385Z",
   "items": [
     {
       "billId": "POLICY_148978355",
@@ -2932,6 +2932,15 @@
       ]
     },
     {
+      "billId": "ADMRUL_2200000109541",
+      "title": "보험업감독업무시행세칙",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-17",
+      "tags": []
+    },
+    {
       "billId": "ADMRUL_2200000109537",
       "title": "전자금융감독규정시행세칙",
       "stage": "일부개정",
@@ -3029,6 +3038,17 @@
     {
       "billId": "ADMRUL_2100000289854",
       "title": "통계작성의 변경승인(협의) 고시(연금통계)",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-17",
+      "tags": [
+        "통계"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000289852",
+      "title": "통계작성의 변경승인(협의) 고시(국가공무원인사통계)",
       "stage": "일부개정",
       "category": "개정",
       "administration": "이재명정부",
