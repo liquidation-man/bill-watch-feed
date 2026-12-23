@@ -1,7 +1,7 @@
 {
   "billId": "PRC_7B1AA3A4B34545359E0606CCC1D6A4",
   "title": "상법 일부개정법률안",
-  "committee": "",
+  "committee": "법제사법위원회",
   "proposer": "이훈기의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_7B1AA3A4B34545359E0606CCC1D6A4&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "법"
+  ]
 }
