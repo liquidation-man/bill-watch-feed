@@ -1,7 +1,7 @@
 {
   "billId": "PRC_1A9BAD4562D5411D88A2DE62FFAA97",
   "title": "법원조직법 일부개정법률안",
-  "committee": "",
+  "committee": "법제사법위원회",
   "proposer": "정청래의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_1A9BAD4562D5411D88A2DE62FFAA97&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "법"
+  ]
 }

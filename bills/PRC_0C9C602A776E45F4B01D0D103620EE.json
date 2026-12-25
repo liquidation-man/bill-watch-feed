@@ -1,7 +1,7 @@
 {
   "billId": "PRC_0C9C602A776E45F4B01D0D103620EE",
   "title": "재외동포기본법 일부개정법률안",
-  "committee": "",
+  "committee": "외교통일위원회",
   "proposer": "홍기원의원 등 12인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_0C9C602A776E45F4B01D0D103620EE&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "외교"
+  ]
 }
