@@ -1,6 +1,106 @@
 {
-  "generatedAt": "2026-12-29T03:01:08.851Z",
+  "generatedAt": "2026-12-29T15:37:32.220Z",
   "items": [
+    {
+      "billId": "POLICY_148978957",
+      "title": "담합 조사 개시 후 1순위로 자진 신고해도 과징금 25% 내야",
+      "stage": "정책뉴스",
+      "category": "정책",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "billId": "POLICY_148978954",
+      "title": "재생에너지 6.8GW 전력망 접속 앞당긴다…이르면 내년",
+      "stage": "정책뉴스",
+      "category": "정책",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "billId": "POLICY_148978943",
+      "title": "내년 소상공인 정책금융 16조 6500억 원 신규 공급",
+      "stage": "정책뉴스",
+      "category": "정책",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": [
+        "산업"
+      ]
+    },
+    {
+      "billId": "POLICY_148978942",
+      "title": "양극화 해소에 현장 목소리 반영…대통령 직속 '민생대전환위' 설치",
+      "stage": "정책뉴스",
+      "category": "정책",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": [
+        "세금"
+      ]
+    },
+    {
+      "billId": "POLICY_148978941",
+      "title": "살던 곳에서 의료·요양·돌봄 함께…2030년까지 113만 명 지원",
+      "stage": "정책뉴스",
+      "category": "정책",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": [
+        "보건"
+      ]
+    },
+    {
+      "billId": "POLICY_148978935",
+      "title": "정부, '휴머노이드 로봇 안전 가이드' 마련…국제표준보다 앞서",
+      "stage": "정책뉴스",
+      "category": "정책",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "billId": "POLICY_148978934",
+      "title": "청소년쉼터 퇴소 후 지원 '1년 이상'으로 확대…보호 공백 해소",
+      "stage": "정책뉴스",
+      "category": "정책",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "billId": "POLICY_148978931",
+      "title": "'청년 AI 첫 일자리' 지원…채용 기업에 1인당 월 최대 235만 원",
+      "stage": "정책뉴스",
+      "category": "정책",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "billId": "POLICY_148978926",
+      "title": "직장인 세부담 줄인다…소득세 과표구간 상향·식대 비과세 확대",
+      "stage": "정책뉴스",
+      "category": "정책",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": [
+        "세금"
+      ]
+    },
+    {
+      "billId": "POLICY_148978925",
+      "title": "철도 투자 10년간 230.5조 원 '역대 최대'…지방 광역급행망 확충",
+      "stage": "정책뉴스",
+      "category": "정책",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": [
+        "교통"
+      ]
+    },
     {
       "billId": "POLICY_148978908",
       "title": "[정책 바로보기] 개인정보 유출사고 잇따르는데, 개보위는?",
@@ -2342,6 +2442,48 @@
       ]
     },
     {
+      "billId": "ADMRUL_2100000290886",
+      "title": "2026년 우정사업본부 기록관리표",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290798",
+      "title": "재해구호 전문인력 양성기관 지정 기준·절차 및 교육운영 규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": [
+        "행정"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000290780",
+      "title": "문화체육관광부 인사관리규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": [
+        "문화"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000290658",
+      "title": "문화체육관광부 2030청년자문단 구성 및 운영에 관한 규정",
+      "stage": "전부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": [
+        "문화"
+      ]
+    },
+    {
       "billId": "ADMRUL_2100000290546",
       "title": "화학물질의 분류 및 표시 등에 관한 규정",
       "stage": "일부개정",
@@ -2396,6 +2538,15 @@
       "tags": [
         "문화"
       ]
+    },
+    {
+      "billId": "ADMRUL_2100000290286",
+      "title": "안전확인대상생활화학제품의 소분 판매 등에 관한 지침",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-29",
+      "tags": []
     },
     {
       "billId": "POLICY_148978858",
@@ -3489,6 +3640,108 @@
       "administration": "이재명정부",
       "date": "2026-12-28",
       "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290908",
+      "title": "국가데이터처 교육훈련시간 승진반영제도 운영지침",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-28",
+      "tags": [
+        "통계"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000290904",
+      "title": "국가데이터처 다면평가 운영지침",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-28",
+      "tags": [
+        "통계"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000290860",
+      "title": "자율기구 소나무재선충병광역대응단의 설치 및 운영에 관한 규정",
+      "stage": "제정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-28",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290842",
+      "title": "국가데이터처 인사관리 규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-28",
+      "tags": [
+        "통계"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000290770",
+      "title": "약제 급여 목록 및 급여 상한금액표",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-28",
+      "tags": [
+        "보건"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000290732",
+      "title": "법제처 소속 공무원 보직관리기준",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-28",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290726",
+      "title": "조달청 시설공사 맞춤형서비스 관급자재 선정 운영기준",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-28",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290718",
+      "title": "장애인활동지원 급여비용 등에 관한 고시",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-28",
+      "tags": [
+        "보건"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000290712",
+      "title": "균형인사지침",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-28",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290706",
+      "title": "진료지원업무 교육과정 등에 관한 고시",
+      "stage": "제정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-12-28",
+      "tags": [
+        "보건"
+      ]
     },
     {
       "billId": "ADMRUL_2100000290592",
