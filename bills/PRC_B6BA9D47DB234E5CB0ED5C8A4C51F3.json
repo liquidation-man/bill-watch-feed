@@ -1,7 +1,7 @@
 {
   "billId": "PRC_B6BA9D47DB234E5CB0ED5C8A4C51F3",
   "title": "특정범죄신고자 등 보호법 일부개정법률안",
-  "committee": "",
+  "committee": "법제사법위원회",
   "proposer": "송옥주의원 등 12인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B6BA9D47DB234E5CB0ED5C8A4C51F3&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "법"
+  ]
 }

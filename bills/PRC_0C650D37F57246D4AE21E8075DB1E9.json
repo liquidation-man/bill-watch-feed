@@ -1,7 +1,7 @@
 {
   "billId": "PRC_0C650D37F57246D4AE21E8075DB1E9",
   "title": "경찰관 직무집행법 일부개정법률안",
-  "committee": "",
+  "committee": "행정안전위원회",
   "proposer": "박선원의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_0C650D37F57246D4AE21E8075DB1E9&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "행정"
+  ]
 }

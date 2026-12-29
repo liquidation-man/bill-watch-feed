@@ -1,7 +1,7 @@
 {
   "billId": "PRC_2D22964EEF224F0CB6E4691A032A9F",
   "title": "목재의 지속가능한 이용에 관한 법률 일부개정법률안",
-  "committee": "",
+  "committee": "농림축산식품해양수산위원회",
   "proposer": "윤준병의원 등 11인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2D22964EEF224F0CB6E4691A032A9F&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "농업"
+  ]
 }
