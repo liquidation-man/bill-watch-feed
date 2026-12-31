@@ -1,7 +1,7 @@
 {
   "billId": "PRC_D87A048341044B9B9C145021EA9975",
   "title": "낚시 관리 및 육성법 일부개정법률안",
-  "committee": "",
+  "committee": "농림축산식품해양수산위원회",
   "proposer": "엄태영의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D87A048341044B9B9C145021EA9975&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "농업"
+  ]
 }
