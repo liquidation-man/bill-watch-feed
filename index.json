@@ -1,11 +1,320 @@
 {
-  "generatedAt": "2027-01-01T00:04:02.727Z",
+  "generatedAt": "2027-01-01T06:51:14.790Z",
   "items": [
+    {
+      "billId": "POLICY_148979168",
+      "title": "작년 수출 1조 1931억 달러 '역대 최대'…세계 4위 수출국 도약 전망",
+      "stage": "정책뉴스",
+      "category": "정책",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "POLICY_148979165",
+      "title": "휘발유 최고가격, 1월1일부로 해제…경유·등유는 현행 가격 유지",
+      "stage": "정책뉴스",
+      "category": "정책",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "POLICY_148979163",
+      "title": "이 대통령 \"함께 도약하는 K-성장 시대로…이제 민생 역전의 시간\"",
+      "stage": "정책뉴스",
+      "category": "정책",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
     {
       "billId": "POLICY_148979153",
       "title": "[정책 바로보기] 청년 취업난 심각…정부, 공공일자리만 늘린다?",
       "stage": "정책뉴스",
       "category": "정책",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000291558",
+      "title": "현장 실무인재 양성을 위한 직업능력개발훈련 운영규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000291388",
+      "title": "화학물질안전원 기본운영규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000291302",
+      "title": "국립축산과학원 기본운영규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000291288",
+      "title": "관세조사 운영에 관한 훈령",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": [
+        "세금"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000291258",
+      "title": "통합정보시스템 이용에 관한 훈령",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": [
+        "세금"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000291198",
+      "title": "국가데이터처 위임전결 규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": [
+        "통계"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000291148",
+      "title": "내항화물운송사업자 유가보조금 지급지침",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": [
+        "농업"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000291144",
+      "title": "교육부 정책연구용역 관리규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290988",
+      "title": "장애인 고용부담금의 부담기초액",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290872",
+      "title": "전남지방우정청 현업관서의 설치 등에 관한 규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290816",
+      "title": "고용노동부 민원담당공무원 수당지급 규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290790",
+      "title": "경인지방우정청 현업관서의 설치 등에 관한 규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290728",
+      "title": "국민취업지원제도 운영규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290688",
+      "title": "국가보훈부와 그 소속기관의 회계관계공무원 관직지정 및 재정보증 등에 관한 규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290672",
+      "title": "주요물품 정수책정 기준",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290668",
+      "title": "한국정책방송원 분임 예산집행심의회 운영규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290470",
+      "title": "(충청지방우정청) 특급우편물의 취급지역, 취급우체국, 취급시간에 대한 고시",
+      "stage": "폐지제정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290240",
+      "title": "출입국기록관리 및 정보화업무처리지침",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290158",
+      "title": "자율기구 \"민자ㆍ개발사업추진단\" 설치 및 운영에 관한 규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": [
+        "특정사업"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000290146",
+      "title": "교도소와 소년원 및 외국인보호소 등 의무관 임상연구비 지급지침",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290050",
+      "title": "(기후에너지환경부)참고인 등 비용 지급에 관한 규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290046",
+      "title": "환경특별사법경찰관리 집무규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290034",
+      "title": "육아휴직 결원보충 활성화를 위한 식품의약품안전처와 그 소속기관에 두는 별도정원 운영규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000290026",
+      "title": "도서자가발전시설 관리ㆍ운영규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000289906",
+      "title": "법무부 기록관 운영 및 기록물관리에 관한 규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000289838",
+      "title": "테마파크시설 안전관리자 안전교육 기관 고시",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": [
+        "문화"
+      ]
+    },
+    {
+      "billId": "ADMRUL_2100000289002",
+      "title": "수출용 신형연구로 개발 및 실증사업 운영규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000288984",
+      "title": "국가품종목록 등재품종 성능심사요령",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000288422",
+      "title": "국립정신건강센터 대관 규정",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "billId": "ADMRUL_2100000288236",
+      "title": "수문조사 종사자 교육 운영규정",
+      "stage": "일부개정",
+      "category": "개정",
       "administration": "이재명정부",
       "date": "2027-01-01",
       "tags": []
@@ -4051,6 +4360,15 @@
       "title": "국가기술표준원고시제2026-0500호(한국산업표준 개정 고시(KS I ISO 16664 등 3종))",
       "stage": "고시",
       "category": "관보",
+      "administration": "이재명정부",
+      "date": "2026-12-31",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "일부개정",
+      "category": "개정",
       "administration": "이재명정부",
       "date": "2026-12-31",
       "tags": []
@@ -178292,6 +178610,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-09-15",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_조세특례제한법",
       "title": "조세특례제한법",
       "stage": "타법개정",
@@ -306933,6 +307260,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2026-03-17",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_조세특례제한법",
       "title": "조세특례제한법",
       "stage": "타법개정",
@@ -356928,6 +357264,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "타법개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2025-12-30",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_진실ㆍ화해를위한과거사정리위원회권고사항에대한이행상황점검ㆍ관리등에관한규정",
       "title": "진실ㆍ화해를위한과거사정리위원회 권고사항에 대한 이행상황 점검ㆍ관리 등에 관한 규정",
       "stage": "타법개정",
@@ -361611,6 +361956,15 @@
     {
       "billId": "LAWHIST_청년고용촉진특별법시행령",
       "title": "청년고용촉진 특별법 시행령",
+      "stage": "타법개정",
+      "category": "개정",
+      "administration": "이재명정부",
+      "date": "2025-12-23",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
       "stage": "타법개정",
       "category": "개정",
       "administration": "이재명정부",
@@ -810306,6 +810660,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "윤석열정부",
+      "date": "2023-12-31",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_주세법시행령",
       "title": "주세법 시행령",
       "stage": "일부개정",
@@ -1050768,6 +1051131,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "타법개정",
+      "category": "개정",
+      "administration": "문재인정부",
+      "date": "2022-02-17",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_직업교육훈련촉진법시행령",
       "title": "직업교육훈련 촉진법 시행령",
       "stage": "타법개정",
@@ -1052258,6 +1052630,15 @@
     {
       "billId": "LAWHIST_청년고용촉진특별법시행령",
       "title": "청년고용촉진 특별법 시행령",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "문재인정부",
+      "date": "2021-12-21",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
       "stage": "일부개정",
       "category": "개정",
       "administration": "문재인정부",
@@ -1055253,6 +1055634,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "문재인정부",
+      "date": "2021-06-29",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_아동복지법시행령",
       "title": "아동복지법 시행령",
       "stage": "일부개정",
@@ -1057862,6 +1058252,15 @@
     {
       "billId": "LAWHIST_청년고용촉진특별법시행령",
       "title": "청년고용촉진 특별법 시행령",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "문재인정부",
+      "date": "2021-01-05",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
       "stage": "일부개정",
       "category": "개정",
       "administration": "문재인정부",
@@ -1323073,6 +1323472,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "문재인정부",
+      "date": "2019-09-10",
+      "tags": []
+    },
+    {
       "billId": "PRC_Y1N9M0E9T1H0W1G0P1K8M4Q2X0T6G9",
       "title": "영유아보육법 일부개정법률안",
       "stage": "발의",
@@ -1379321,6 +1379729,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "제정",
+      "category": "개정",
+      "administration": "문재인정부",
+      "date": "2019-04-16",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_전자장치부착등에관한법률시행령",
       "title": "전자장치 부착 등에 관한 법률 시행령",
       "stage": "일부개정",
@@ -1424739,6 +1425156,15 @@
     {
       "billId": "LAWHIST_청년고용촉진특별법시행령",
       "title": "청년고용촉진 특별법 시행령",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "문재인정부",
+      "date": "2018-12-31",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
       "stage": "일부개정",
       "category": "개정",
       "administration": "문재인정부",
@@ -1754427,6 +1754853,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "박근혜정부",
+      "date": "2016-12-27",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_지방재정법",
       "title": "지방재정법",
       "stage": "타법개정",
@@ -1814546,6 +1814981,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "박근혜정부",
+      "date": "2016-09-13",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_지방자치단체를당사자로하는계약에관한법률시행령",
       "title": "지방자치단체를 당사자로 하는 계약에 관한 법률 시행령",
       "stage": "일부개정",
@@ -1816204,6 +1816648,15 @@
     {
       "billId": "LAWHIST_청년고용촉진특별법시행령",
       "title": "청년고용촉진 특별법 시행령",
+      "stage": "타법개정",
+      "category": "개정",
+      "administration": "박근혜정부",
+      "date": "2016-09-05",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
       "stage": "타법개정",
       "category": "개정",
       "administration": "박근혜정부",
@@ -2246345,6 +2246798,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "박근혜정부",
+      "date": "2013-10-30",
+      "tags": []
+    },
+    {
       "billId": "PRC_W1U3S1I0I3J0Y1I4M4W7Y1I0L3T4X9",
       "title": "원자력안전법 일부개정법률안",
       "stage": "발의",
@@ -2286191,6 +2286653,15 @@
     {
       "billId": "LAWHIST_청년고용촉진특별법시행령",
       "title": "청년고용촉진 특별법 시행령",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "박근혜정부",
+      "date": "2013-05-22",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
       "stage": "일부개정",
       "category": "개정",
       "administration": "박근혜정부",
@@ -2370589,6 +2371060,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "타법개정",
+      "category": "개정",
+      "administration": "이명박정부",
+      "date": "2012-07-31",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_다문화가족지원법",
       "title": "다문화가족지원법",
       "stage": "일부개정",
@@ -2451081,6 +2451561,15 @@
     {
       "billId": "LAWHIST_청년고용촉진특별법시행령",
       "title": "청년고용촉진 특별법 시행령",
+      "stage": "타법개정",
+      "category": "개정",
+      "administration": "이명박정부",
+      "date": "2012-01-06",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
       "stage": "타법개정",
       "category": "개정",
       "administration": "이명박정부",
@@ -2553132,6 +2553621,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이명박정부",
+      "date": "2011-03-30",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_디자인보호법시행규칙",
       "title": "디자인보호법 시행규칙",
       "stage": "일부개정",
@@ -2598414,6 +2598912,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "타법개정",
+      "category": "개정",
+      "administration": "이명박정부",
+      "date": "2010-08-25",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_과학기술분야정부출연연구기관등의설립ㆍ운영및육성에관한법률",
       "title": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률",
       "stage": "타법개정",
@@ -2601861,6 +2602368,15 @@
     {
       "billId": "LAWHIST_청년고용촉진특별법시행령",
       "title": "청년고용촉진 특별법 시행령",
+      "stage": "타법개정",
+      "category": "개정",
+      "administration": "이명박정부",
+      "date": "2010-07-12",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
       "stage": "타법개정",
       "category": "개정",
       "administration": "이명박정부",
@@ -2606196,6 +2606712,15 @@
     {
       "billId": "LAWHIST_청년고용촉진특별법시행령",
       "title": "청년고용촉진 특별법 시행령",
+      "stage": "타법개정",
+      "category": "개정",
+      "administration": "이명박정부",
+      "date": "2010-06-04",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
       "stage": "타법개정",
       "category": "개정",
       "administration": "이명박정부",
@@ -2649227,6 +2649752,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이명박정부",
+      "date": "2009-12-15",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_산림자원의조성및관리에관한법률시행령",
       "title": "산림자원의 조성 및 관리에 관한 법률 시행령",
       "stage": "타법개정",
@@ -2672332,6 +2672866,24 @@
     {
       "billId": "LAWHIST_청년고용촉진특별법시행령",
       "title": "청년고용촉진 특별법 시행령",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이명박정부",
+      "date": "2009-10-09",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "타법개정",
+      "category": "개정",
+      "administration": "이명박정부",
+      "date": "2009-10-09",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
       "stage": "일부개정",
       "category": "개정",
       "administration": "이명박정부",
@@ -2724964,6 +2725516,24 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "타법개정",
+      "category": "개정",
+      "administration": "이명박정부",
+      "date": "2008-12-31",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이명박정부",
+      "date": "2008-12-31",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_철도안전법",
       "title": "철도안전법",
       "stage": "타법개정",
@@ -2772093,6 +2772663,24 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이명박정부",
+      "date": "2008-02-29",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "일부개정",
+      "category": "개정",
+      "administration": "이명박정부",
+      "date": "2008-02-29",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_철도안전법",
       "title": "철도안전법",
       "stage": "타법개정",
@@ -2780134,6 +2780722,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "타법개정",
+      "category": "개정",
+      "administration": null,
+      "date": "2006-06-12",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_직업교육훈련촉진법시행령",
       "title": "직업교육훈련 촉진법 시행령",
       "stage": "타법개정",
@@ -2782722,6 +2783319,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "타법개정",
+      "category": "개정",
+      "administration": null,
+      "date": "2005-06-23",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_유아교육법",
       "title": "유아교육법",
       "stage": "타법개정",
@@ -2784790,6 +2785396,15 @@
       "tags": []
     },
     {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
+      "stage": "제정",
+      "category": "개정",
+      "administration": null,
+      "date": "2004-06-29",
+      "tags": []
+    },
+    {
       "billId": "LAWHIST_주차장법",
       "title": "주차장법",
       "stage": "일부개정",
@@ -2785274,6 +2785889,15 @@
     {
       "billId": "LAWHIST_청년고용촉진특별법시행령",
       "title": "청년고용촉진 특별법 시행령",
+      "stage": "제정",
+      "category": "개정",
+      "administration": null,
+      "date": "2004-03-05",
+      "tags": []
+    },
+    {
+      "billId": "LAWHIST_청년고용촉진특별법",
+      "title": "청년고용촉진 특별법",
       "stage": "제정",
       "category": "개정",
       "administration": null,
