@@ -1,7 +1,7 @@
 {
   "billId": "PRC_E99D40E65444440388EC5CD9FA5A15",
   "title": "재난적의료비 지원에 관한 법률 일부개정법률안",
-  "committee": "",
+  "committee": "보건복지위원회",
   "proposer": "소병훈의원 등 12인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E99D40E65444440388EC5CD9FA5A15&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "보건"
+  ]
 }

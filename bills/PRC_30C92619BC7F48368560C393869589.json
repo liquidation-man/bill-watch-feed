@@ -1,7 +1,7 @@
 {
   "billId": "PRC_30C92619BC7F48368560C393869589",
   "title": "음악산업진흥에 관한 법률 일부개정법률안",
-  "committee": "",
+  "committee": "문화체육관광위원회",
   "proposer": "김재원의원 등 10인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_30C92619BC7F48368560C393869589&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "문화"
+  ]
 }

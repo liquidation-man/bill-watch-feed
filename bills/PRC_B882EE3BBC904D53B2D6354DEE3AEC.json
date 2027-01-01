@@ -1,7 +1,7 @@
 {
   "billId": "PRC_B882EE3BBC904D53B2D6354DEE3AEC",
   "title": "어촌특화발전 지원 특별법 일부개정법률안",
-  "committee": "",
+  "committee": "농림축산식품해양수산위원회",
   "proposer": "서삼석의원 등 16인",
   "assemblyTerm": 22,
   "events": [
@@ -14,5 +14,7 @@
       "sourceUrl": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B882EE3BBC904D53B2D6354DEE3AEC&ageFrom=22&ageTo=22"
     }
   ],
-  "tags": []
+  "tags": [
+    "농업"
+  ]
 }
